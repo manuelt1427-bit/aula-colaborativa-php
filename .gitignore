@@ -25,6 +25,8 @@
 /storage/framework/views/*.php
 /bootstrap/cache/*.php
 /vendor
+/.rust-toolchain/
+/aula-colaborativa-rust/
 _ide_helper.php
 Homestead.json
 Homestead.yaml

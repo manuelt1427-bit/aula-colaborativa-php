@@ -1,5 +1,7 @@
 # Aula colaborativa · backend Laravel PHP
 
+> La carpeta local `aula-colaborativa-rust` contiene únicamente una plantilla inicial de Laravel Rust y se gestiona como proyecto Git independiente. La API del aula todavía no está migrada a Rust; no es un reemplazo funcional del backend PHP. Las referencias siguientes a una implementación Rust describen el objetivo y deben verificarse cuando se complete la migración.
+
 API del aula y la pizarra colaborativa implementada con Laravel 13 y PHP. Este repositorio es la referencia del esquema MySQL compartido con [aula-colaborativa-rust](../aula-colaborativa-rust). Los dos backends leen y escriben las mismas cuentas, aulas, sesiones, participantes y pizarrones.
 
 Laravel PHP administra las migraciones. Prepara la base desde este repositorio una sola vez; Rust se conecta a ella y no ejecuta migraciones propias.
